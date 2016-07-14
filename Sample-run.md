@@ -70,7 +70,7 @@ If we want to set the minimum distance between pointings we can set this using `
 
 21. Now we can plot those top pointing. `plot object top_pointings`. 
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_top_pointings.png" alt="Superpixels shown as a grid.." width="300"></p>
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_toppointings.png" alt="Superpixels shown as a grid.." width="300"></p>
 
 22. Dumping these pointings and their meta-data to disk is the next step of this algorithm which will be included in the next version of this tool. 
 
