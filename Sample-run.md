@@ -22,8 +22,8 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. Dimensions for this window will be configurable in future versions of this tool. 
 
-<img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300">
+<p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
 
 9. Now let's load a catalogue containing sources of bright stars. The code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. 
 
-    get cat usno 
+    `get cat usno` 
