@@ -6,11 +6,17 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 3. Load the IPHAS utility by running `processIPHAS.py` or if you have aliased it `iphas`.
 
-    rashley$ iphas
-    Initialising an empty IPHAS data class
-    iphas> 
+> $ iphas
+
+> Initialising an empty IPHAS data class
+
+> iphas> 
 
 4. You can check the versions of Python and the various libraries you have installed locally by typing `versions`. Note: For all commands in this utility, you can type a shorter version of the command provided that it is non-ambiguous. So, in this case for example, typing `ver` will also work. 
 
-5. You can see a list of currently available commands by typing `help`.  More detailed help can be found by typing `help [command]` 
+5. You can see a list of currently available commands by typing `help`.  More detailed help can be found by typing `help [command]`. Note that the help text is still in its infancy. Will be augmented soon. 
+
+6. Let's load an IPHAS CCD image. `load r570144-1.fits.fz`. The CCD will load and you will see some information about the image including world coordinates, transformations, etc. This will be cleaned up a bit in subsequent versions. 
+
+7. You can view all of the FITS headers by typing `show headers`. In individual header can be found by typing `show [header]`. For example, `show WFFBAND` will tell you the filter used for the image. 
 
