@@ -35,3 +35,5 @@ This page describes an example run through of the IPHAS utility, highlighting so
 10. To list all of the objects in the catalogue, use `type cat [catalog name]`. For example `type cat usno`.
 
 11. Plot the catalog on the CCD image preview, `plot cat usno`.
+
+        <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
