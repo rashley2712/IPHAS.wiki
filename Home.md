@@ -25,5 +25,21 @@ When you run the IPHAS utility you should get a prompt ready to take the first c
 
 ## Dependencies
 
-The IPHAS utility uses several 
+The IPHAS utility uses several Python libraries. You will need to make sure the following are installed.
+
+* Astropy
+* Numpy
+* Matplotlib
+* Python Image Library (PIL)
+* Astroquery
+
+We haven't tested various versions of each library yet, but we can confirm that the following combination works: 
+    
+    Sys: 2.7.10 (default, Oct 23 2015, 19:19:21) 
+    [GCC 4.2.1 Compatible Apple LLVM 7.0.0 (clang-700.0.59.5)]
+    Astropy: 1.1.dev12206
+    Numpy: 1.9.1
+    Matplotlib: 1.3.1
+    Python Image Library (PIL): 1.1.7
+    Astroquery: 0.3.1    
 
