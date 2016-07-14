@@ -42,7 +42,7 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 14. The next step is to create an image mask to apply to the original image that will mask out all of the stars (or point sources). First build a mask of all of the USNO sources, `mask usno`. 
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno_mask.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
 
 15. Also create a mask for the DR2 sources, `mask dr2`. 
 
@@ -50,4 +50,7 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_border.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
 
- 
+17. We can now apply the mask to our original image. `apply`
+
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_masked_zoom.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+
