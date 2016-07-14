@@ -1,16 +1,16 @@
 This page describes an example run through of the IPHAS utility, highlighting some of the features that are currently available. This example will be updated as the feature list is extended.
 
-1. Make sure you have the IPHAS utility in your $PATH. This means getting `processIPHAS.py` in your path. The way I do this is to make a symbolic link called `iphas`, located in a directory already in my path, the points to wherever the `processIPHAS.py` script is located. 
+1. Make sure you have the IPHAS utility in your $PATH. This means getting `processIPHAS.py` in your path. The way I do this is to make a symbolic link called `iphas`, located in a directory already in my path, the points to wherever the `1. 1. processIPHAS.py` script is located. 
 
 2. Change directory to somewhere where there are some IPHAS CCD images stored. You can download a quick sample at [http://deneb.astro.warwick.ac.uk/phrnaw/tmp/iphas_samples.tar](http://deneb.astro.warwick.ac.uk/phrnaw/tmp/iphas_samples.tar)
 
 3. Load the IPHAS utility by running `processIPHAS.py` or if you have aliased it `iphas`.
 
-> $ iphas
+    > $ iphas
 
-> Initialising an empty IPHAS data class
+    > Initialising an empty IPHAS data class
 
-> iphas> 
+    > iphas> 
 
 4. You can check the versions of Python and the various libraries you have installed locally by typing `versions`. Note: For all commands in this utility, you can type a shorter version of the command provided that it is non-ambiguous. So, in this case for example, typing `ver` will also work. 
 
@@ -22,14 +22,14 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. Dimensions for this window will be configurable in future versions of this tool. 
 
-<p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
 
 9. Now let's load a catalogue containing sources of bright stars. The code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. 
 
     `get cat usno` 
 
-The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. 
+    The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. 
 
-The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
+    The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
 
 10. 
