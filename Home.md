@@ -35,8 +35,6 @@ The IPHAS utility uses several Python libraries. You will need to make sure the 
 
 We haven't tested various versions of each library yet, but we can confirm that the following combination works: 
     
-    Sys: 2.7.10 (default, Oct 23 2015, 19:19:21) 
-    [GCC 4.2.1 Compatible Apple LLVM 7.0.0 (clang-700.0.59.5)]
     Astropy: 1.1.dev12206
     Numpy: 1.9.1
     Matplotlib: 1.3.1
