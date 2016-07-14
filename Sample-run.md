@@ -32,4 +32,6 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
 
-10. 
+10. To list all of the objects in the catalogue, use `type cat [catalog name]`. For example `type cat usno`.
+
+11. Plot the catalog on the CCD image preview, `plot cat usno`.
