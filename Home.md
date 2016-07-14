@@ -14,7 +14,11 @@ In order to install the utility, just clone the GitHub repository locally.
 
     git clone https://github.com/rashley2712/IPHAS
 
-You will also need to ensure that the executable Python script `processIPHAS.py` is in the $PATH somewhere. What I usually do is create a symbolic link to this file from a directory that is already in the $PATH, for example `ln -s /home/[username]/code/IPHAS/processIPHAS.py /home/[username]/bin/iphas`. This means I can start the utility by typing `iphas` from the shell.
+You will also need to ensure that the executable Python script `processIPHAS.py` is in the $PATH somewhere. What I usually do is create a symbolic link to this file from a directory that is already in the $PATH, for example:
+
+    ln -s /home/[username]/code/IPHAS/processIPHAS.py /home/[username]/bin/iphas 
+
+This means I can start the utility by typing `iphas` from the shell.
 
 When you run the IPHAS utility you should get a prompt ready to take the first command: 
 
