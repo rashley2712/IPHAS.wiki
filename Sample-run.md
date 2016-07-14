@@ -59,3 +59,11 @@ This page describes an example run through of the IPHAS utility, highlighting so
 19. Now make the superpixels. `make pixels`. 
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_superpixels.png" alt="Superpixels shown as a grid.." width="300"></p>
+
+20. Now we can fetch the top pointings and place them in a stored object. For this we use the command, `get pointings [n] [stored_object]`, where `[n]` is the number of pointings we want. For top pointings make `n` a positive number and for bottom pointings a negative number. `[stored_object]` is the name of the object that we want to store the pointings in for later use. 
+
+    So, to get the top 50 pointings and put them in an object called "top_pointings" we use the command, `get pointings 50 top_pointings`.
+
+    ... and to get the 30 bottom pointings we use, `get pointings -30 bottom_pointings`.
+
+
