@@ -6,11 +6,9 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 3. Load the IPHAS utility by running `processIPHAS.py` or if you have aliased it `iphas`.
 
-    > $ iphas
-
-    > Initialising an empty IPHAS data class
-
-    > iphas> 
+        $ iphas
+        Initialising an empty IPHAS data class
+        iphas> 
 
 4. You can check the versions of Python and the various libraries you have installed locally by typing `versions`. Note: For all commands in this utility, you can type a shorter version of the command provided that it is non-ambiguous. So, in this case for example, typing `ver` will also work. 
 
@@ -37,3 +35,19 @@ This page describes an example run through of the IPHAS utility, highlighting so
 11. Plot the catalog on the CCD image preview, `plot cat usno`.
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+
+12. Before loading the DR2 catalogue, we need to make sure that we are going to query Vizier to a deep enough magnitude. Let's set the magnitude limit. `set maglimit 22`. 
+
+13. Now get the `DR2` catalogue as well. `get cat dr2`. Plot this catalogue on the image, `plot cat dr2`.
+
+14. The next step is to create an image mask to apply to the original image that will mask out all of the stars (or point sources). First build a mask of all of the USNO sources, `mask usno`. 
+
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+
+15. Also create a mask for the DR2 sources, `mask dr2`. 
+
+16. It is a good idea to mask out the border areas of the CCD. At the moment the default width is 50 pixels, but this will be configurable soon. `mask border`
+
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_border.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+
+ 
