@@ -2,7 +2,7 @@ All of the commands issued through the IPHAS tool's interface can be run as a sc
 
 You can add comments to the script by beginning the line with the `#` character.
 
-An example script, that is more or less the same as the example featured in the Sample page is shown below. 
+An example script, that is more or less the same as the example featured in the [Sample page](https://github.com/rashley2712/IPHAS/wiki/Sample-run) is shown below. 
 
     echo
     versions
