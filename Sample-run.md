@@ -74,6 +74,6 @@ If we want to set the minimum distance between pointings we can set this using `
 
 22. Dumping these pointings and their meta-data to disk is the next step of this algorithm which will be included in the next version of this tool. 
 
-23. All of the above can be scripted. See the Wiki page on [scripting the IPHAS tool]().
+23. All of the above can be scripted. See the Wiki page on [scripting the IPHAS tool](https://github.com/rashley2712/IPHAS/wiki/Scripting).
 
 
