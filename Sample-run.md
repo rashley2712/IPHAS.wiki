@@ -66,7 +66,7 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     ... and to get the 30 bottom pointings we use, `get pointings -30 bottom_pointings`.
 
-If we want to set the minimum distance between pointings we can set this using `set spacinglimit [arcminutes]`.
+    If we want to set the minimum distance between pointings we can set this using `set spacinglimit [arcminutes]`.
 
 21. Now we can plot those top pointing. `plot object top_pointings`. 
 
