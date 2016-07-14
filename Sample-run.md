@@ -52,5 +52,10 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 17. We can now apply the mask to our original image. `apply`
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_masked_zoom.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_masked_zoom.png" alt="Zoom in on the masked image." width="300"></p>
 
+18. We can define the Superpixel size using `set superpixelsize [n]`. For example, let's try 25x25, `set superpixelsize 25`. 
+
+19. Now make the superpixels. `make pixels`. 
+
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_superpixels.png" alt="Superpixels shown as a grid.." width="300"></p>
