@@ -21,3 +21,4 @@ This page describes an example run through of the IPHAS utility, highlighting so
 7. You can view all of the FITS headers by typing `show headers`. In individual header can be found by typing `show [header]`. For example, `show WFFBAND` will tell you the filter used for the image. 
 
 8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. Dimensions for this window will be configurable in future versions of this tool. 
+![Matplotlib window showing CCD image.](http://www.ing.iac.es/~rashley/images/iphas_original.png)
