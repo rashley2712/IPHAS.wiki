@@ -1,9 +1,9 @@
-Welcome to the IPHAS wiki!
+#Welcome to the IPHAS wiki!
 
 Here you will find instructions on how to install and use the IPHAS image processing utility that was designed to find Ha nebulosities for use in determining pointing for the WEAVE camera. 
 
 You can find the most recent presentation discussing the aims and the status of the project by visiting [WEAVE-IPHAS project status](http://tinyurl.com/weaveiphas). 
 
-About the utility
+#About the utility
 
 The utility package on this GitHub page is a small command-line utility that allows you to load individual CCD images from the IPHAS catalogue, perform some processing on them and then dump the results to disk. It is written in Python 2.7 (it does *not* work in Python 3 yet).  
