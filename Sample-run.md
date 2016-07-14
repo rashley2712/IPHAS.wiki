@@ -27,3 +27,9 @@ This page describes an example run through of the IPHAS utility, highlighting so
 9. Now let's load a catalogue containing sources of bright stars. The code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. 
 
     `get cat usno` 
+
+The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. 
+
+The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
+
+10. 
