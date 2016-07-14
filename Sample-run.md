@@ -66,4 +66,14 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     ... and to get the 30 bottom pointings we use, `get pointings -30 bottom_pointings`.
 
+If we want to set the minimum distance between pointings we can set this using `set spacinglimit [arcminutes]`.
+
+21. Now we can plot those top pointing. `plot object top_pointings`. 
+
+    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_top_pointings.png" alt="Superpixels shown as a grid.." width="300"></p>
+
+22. Dumping these pointings and their meta-data to disk is the next step of this algorithm which will be included in the next version of this tool. 
+
+23. All of the above can be scripted. See the Wiki page on [scripting the IPHAS tool]().
+
 
