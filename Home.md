@@ -1,6 +1,6 @@
 #Welcome to the *WEAVE pointing project* wiki!
 
-Here you will find instructions on how to install and use the IPHAS image processing utility that was designed to find Ha nebulosities for use in determining pointing for the WEAVE, the new wide-field fibre-fed spectroscopy facility for the prime focus of the 4.2m William Herschel Telescope.. 
+Here you will find instructions on how to install and use the IPHAS image processing utility that was designed to find Ha nebulosities for use in determining pointing for the WEAVE, the new wide-field fibre-fed spectroscopy facility for the prime focus of the 4.2m William Herschel Telescope.
 
 You can find the most recent presentation discussing the aims and the status of the project by visiting [WEAVE-IPHAS project status](http://tinyurl.com/weaveiphas). 
 
