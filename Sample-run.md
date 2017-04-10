@@ -22,11 +22,13 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
 
-9. Now let's load a catalogue containing sources of bright stars. The code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. 
+9. Now let's load a catalogue containing sources of bright stars. The code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. Give the `cats` command a few seconds to run.... it is making an online query to the Vizier web service.
 
     `get cat usno` 
 
     The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. 
+
+[The get cat command will then try to save a cached version of the catalogue to the cache directory. It the moment this causes a crash. Urgent bug to be fixed by 11/4/2017].
 
     The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
 
