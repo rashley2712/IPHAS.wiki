@@ -26,11 +26,11 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     `get cat usno` 
 
-    The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. 
+The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. 
 
 > The get cat command will then try to save a cached version of the catalogue to the cache directory. It the moment this causes a crash. Urgent bug to be fixed by 11/4/2017].
 
-    The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
+The tool then automatically strips out any sources return that fall outside of the boundaries of the CCD image. This should not be necessary if Astroquery returns only the sources as specified in the RA, DEC boundaries sent to it. Suspect there is a small bug here, most likely in this tool. This needs to be investigated.  
 
 10. To list all of the objects in the catalogue, use `type cat [catalog name]`. For example `type cat usno`.
 
