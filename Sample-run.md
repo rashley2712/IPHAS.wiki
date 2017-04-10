@@ -1,16 +1,16 @@
 This page describes an example run through of the IPHAS utility, highlighting some of the features that are currently available. This example will be updated as the feature list is extended.
 
-1. Make sure you have the IPHAS utility in your $PATH. This means getting `processIPHAS.py` in your path. The way I do this is to make a symbolic link called `iphas`, located in a directory already in my path, the points to wherever the `1. 1. processIPHAS.py` script is located. 
+1. Make sure you have the IPHAS utility in your $PATH. This means getting `hagridS.py` in your path. The way I do this is to make a symbolic link called `hagrid`, located in a directory already in my path, the points to wherever the `1. 1. hagrid.py` script is located. 
 
-2. Change directory to somewhere where there are some IPHAS CCD images stored. You can download a quick sample at [http://deneb.astro.warwick.ac.uk/phrnaw/tmp/iphas_samples.tar](http://deneb.astro.warwick.ac.uk/phrnaw/tmp/iphas_samples.tar)
+2. Bundled in to the git repository is a sample IPHAS Halpha image, r379556-2.fits.fz. The image was chosen as it contains a nice example Halpha-rich region to experiment with.
 
-3. Load the IPHAS utility by running `processIPHAS.py` or if you have aliased it `iphas`.
+3. Load the IPHAS utility by running `hagrid.py` or if you have aliased it `hagrid`.
 
-        $ iphas
+        $ hagrid
         Initialising an empty IPHAS data class
-        iphas> 
+        hagrid> 
 
-4. You can check the versions of Python and the various libraries you have installed locally by typing `versions`. Note: For all commands in this utility, you can type a shorter version of the command provided that it is non-ambiguous. So, in this case for example, typing `ver` will also work. 
+4. You can check the versions of Python and the various libraries you have installed locally by typing `versions`. Note: For all commands in this utility, you can type a shorter version of the command provided that it is non-ambiguous. So, for example, typing `ver` will also work. 
 
 5. You can see a list of currently available commands by typing `help`.  More detailed help can be found by typing `help [command]`. Note that the help text is still in its infancy. Will be augmented soon. 
 
