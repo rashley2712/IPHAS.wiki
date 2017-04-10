@@ -2,7 +2,7 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 1. Make sure you have the IPHAS utility in your $PATH. This means getting `hagridS.py` in your path. The way I do this is to make a symbolic link called `hagrid`, located in a directory already in my path, the points to wherever the `1. 1. hagrid.py` script is located. 
 
-2. Bundled in to the git repository is a sample IPHAS Halpha image, r379556-2.fits.fz. The image was chosen as it contains a nice example Halpha-rich region to experiment with.
+2. Bundled in to the git repository is a sample IPHAS Halpha image, r379556-2.fits.fz. The image was chosen as it contains a nice example Halpha-rich region to experiment with. If you have your own source of IPHAS images, you can use one of those too. 
 
 3. Load the IPHAS utility by running `hagrid.py` or if you have aliased it `hagrid`.
 
@@ -14,11 +14,11 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 5. You can see a list of currently available commands by typing `help`.  More detailed help can be found by typing `help [command]`. Note that the help text is still in its infancy. Will be augmented soon. 
 
-6. Let's load an IPHAS CCD image. `load r570144-1.fits.fz`. The CCD will load and you will see some information about the image including world coordinates, transformations, etc. This will be cleaned up a bit in subsequent versions. 
+6. Let's load an IPHAS CCD image. `load r379556-2.fits.fz`. The CCD will load and you will see some information about the image including world coordinates, transformations, etc. This will be cleaned up a bit in subsequent versions. 
 
 7. You can view all of the FITS headers by typing `show headers`. In individual header can be found by typing `show [header]`. For example, `show WFFBAND` will tell you the filter used for the image. 
 
-8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. Dimensions for this window will be configurable in future versions of this tool. 
+8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. Dimensions for this window will be configurable in future versions of this tool. The default size for this window is 8in high (images are display in portrait mode). You can adjust the plot window size by using the `set plotwindowsize [x]` which will set the plot window size to [x] inches in height. 
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
 
